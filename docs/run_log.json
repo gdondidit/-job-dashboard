@@ -1,65 +1,65 @@
 {
-  "last_run": "2026-11-29T16:49:37.925160Z",
+  "last_run": "2026-11-29T23:04:08.521682Z",
   "total_jobs_saved": 4,
   "per_term_results": [
     {
       "term": "implementation",
-      "count": 70,
+      "count": 60,
       "error": null
     },
     {
       "term": "onboarding",
-      "count": 50,
-      "error": null
-    },
-    {
-      "term": "client onboarding specialist",
-      "count": 43,
-      "error": null
-    },
-    {
-      "term": "customer onboarding specialist",
-      "count": 4,
-      "error": null
-    },
-    {
-      "term": "senior onboarding specialist",
-      "count": 2,
-      "error": null
-    },
-    {
-      "term": "implementation specialist",
-      "count": 8,
-      "error": null
-    },
-    {
-      "term": "implementation consultant",
-      "count": 58,
-      "error": null
-    },
-    {
-      "term": "healthcare implementation consultant",
-      "count": 33,
-      "error": null
-    },
-    {
-      "term": "EMR implementation specialist",
-      "count": 42,
-      "error": null
-    },
-    {
-      "term": "EHR implementation specialist",
       "count": 40,
       "error": null
     },
     {
+      "term": "client onboarding specialist",
+      "count": 23,
+      "error": null
+    },
+    {
+      "term": "customer onboarding specialist",
+      "count": 34,
+      "error": null
+    },
+    {
+      "term": "senior onboarding specialist",
+      "count": 12,
+      "error": null
+    },
+    {
+      "term": "implementation specialist",
+      "count": 18,
+      "error": null
+    },
+    {
+      "term": "implementation consultant",
+      "count": 14,
+      "error": null
+    },
+    {
+      "term": "healthcare implementation consultant",
+      "count": 24,
+      "error": null
+    },
+    {
+      "term": "EMR implementation specialist",
+      "count": 1,
+      "error": null
+    },
+    {
+      "term": "EHR implementation specialist",
+      "count": 0,
+      "error": null
+    },
+    {
       "term": "clinical systems analyst",
-      "count": 44,
+      "count": 23,
       "error": null
     },
     {
       "term": "health information management analyst",
-      "count": 20,
+      "count": 30,
       "error": null
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "term": "escalation specialist",
-      "count": 32,
+      "count": 21,
       "error": null
     },
     {
       "term": "deployment specialist",
-      "count": 51,
+      "count": 7,
       "error": null
     },
     {
