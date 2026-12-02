@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-01T06:41:45.321381Z",
-  "total_jobs_saved": 15,
+  "last_run": "2026-12-02T04:02:55.218314Z",
+  "total_jobs_saved": 28,
   "per_term_results": [
     {
       "term": "implementation",
@@ -9,77 +9,77 @@
     },
     {
       "term": "onboarding",
-      "count": 40,
+      "count": 50,
       "error": null
     },
     {
       "term": "client onboarding specialist",
-      "count": 22,
+      "count": 33,
       "error": null
     },
     {
       "term": "customer onboarding specialist",
-      "count": 18,
+      "count": 41,
       "error": null
     },
     {
       "term": "senior onboarding specialist",
-      "count": 18,
+      "count": 22,
       "error": null
     },
     {
       "term": "implementation specialist",
-      "count": 73,
+      "count": 40,
       "error": null
     },
     {
       "term": "implementation consultant",
-      "count": 50,
+      "count": 68,
       "error": null
     },
     {
       "term": "healthcare implementation consultant",
-      "count": 19,
+      "count": 59,
       "error": null
     },
     {
       "term": "EMR implementation specialist",
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
       "term": "EHR implementation specialist",
-      "count": 31,
+      "count": 2,
       "error": null
     },
     {
       "term": "clinical systems analyst",
-      "count": 32,
+      "count": 27,
       "error": null
     },
     {
       "term": "health information management analyst",
-      "count": 3,
+      "count": 15,
       "error": null
     },
     {
       "term": "customer training specialist",
-      "count": 80,
+      "count": 40,
       "error": null
     },
     {
       "term": "escalation specialist",
-      "count": 25,
+      "count": 70,
       "error": null
     },
     {
       "term": "deployment specialist",
-      "count": 65,
+      "count": 50,
       "error": null
     },
     {
       "term": "rollout specialist",
-      "count": 50,
+      "count": 24,
       "error": null
     }
   ]
