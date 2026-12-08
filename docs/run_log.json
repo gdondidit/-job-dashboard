@@ -1,85 +1,85 @@
 {
-  "last_run": "2026-12-08T10:24:00.167837Z",
-  "total_jobs_saved": 23,
+  "last_run": "2026-12-08T22:05:01.346546Z",
+  "total_jobs_saved": 30,
   "per_term_results": [
     {
       "term": "implementation",
-      "count": 40,
+      "count": 60,
       "error": null
     },
     {
       "term": "onboarding",
-      "count": 70,
+      "count": 50,
       "error": null
     },
     {
       "term": "client onboarding specialist",
-      "count": 28,
+      "count": 42,
       "error": null
     },
     {
       "term": "customer onboarding specialist",
-      "count": 34,
+      "count": 41,
       "error": null
     },
     {
       "term": "senior onboarding specialist",
-      "count": 40,
+      "count": 25,
       "error": null
     },
     {
       "term": "implementation specialist",
-      "count": 50,
+      "count": 80,
       "error": null
     },
     {
       "term": "implementation consultant",
-      "count": 50,
+      "count": 40,
       "error": null
     },
     {
       "term": "healthcare implementation consultant",
-      "count": 19,
+      "count": 25,
       "error": null
     },
     {
       "term": "EMR implementation specialist",
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
       "term": "EHR implementation specialist",
-      "count": 1,
+      "count": 32,
       "error": null
     },
     {
       "term": "clinical systems analyst",
-      "count": 17,
+      "count": 34,
       "error": null
     },
     {
       "term": "health information management analyst",
-      "count": 3,
+      "count": 7,
       "error": null
     },
     {
       "term": "customer training specialist",
-      "count": 50,
+      "count": 80,
       "error": null
     },
     {
       "term": "escalation specialist",
-      "count": 39,
+      "count": 80,
       "error": null
     },
     {
       "term": "deployment specialist",
-      "count": 27,
+      "count": 78,
       "error": null
     },
     {
       "term": "rollout specialist",
-      "count": 16,
+      "count": 17,
       "error": null
     }
   ]
