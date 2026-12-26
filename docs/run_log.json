@@ -1,85 +1,85 @@
 {
-  "last_run": "2026-12-26T14:47:15.793090Z",
-  "total_jobs_saved": 18,
+  "last_run": "2026-12-26T19:22:26.090807Z",
+  "total_jobs_saved": 21,
   "per_term_results": [
     {
       "term": "implementation",
-      "count": 70,
+      "count": 60,
       "error": null
     },
     {
       "term": "onboarding",
-      "count": 40,
+      "count": 80,
       "error": null
     },
     {
       "term": "client onboarding specialist",
-      "count": 48,
+      "count": 23,
       "error": null
     },
     {
       "term": "customer onboarding specialist",
-      "count": 58,
+      "count": 51,
       "error": null
     },
     {
       "term": "senior onboarding specialist",
-      "count": 55,
+      "count": 33,
       "error": null
     },
     {
       "term": "implementation specialist",
-      "count": 58,
-      "error": null
-    },
-    {
-      "term": "implementation consultant",
-      "count": 78,
-      "error": null
-    },
-    {
-      "term": "healthcare implementation consultant",
-      "count": 36,
-      "error": null
-    },
-    {
-      "term": "EMR implementation specialist",
       "count": 30,
       "error": null
     },
     {
+      "term": "implementation consultant",
+      "count": 30,
+      "error": null
+    },
+    {
+      "term": "healthcare implementation consultant",
+      "count": 53,
+      "error": null
+    },
+    {
+      "term": "EMR implementation specialist",
+      "count": 20,
+      "error": null
+    },
+    {
       "term": "EHR implementation specialist",
-      "count": 40,
+      "count": 0,
       "error": null
     },
     {
       "term": "clinical systems analyst",
-      "count": 48,
+      "count": 52,
       "error": null
     },
     {
       "term": "health information management analyst",
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
       "term": "customer training specialist",
-      "count": 80,
+      "count": 40,
       "error": null
     },
     {
       "term": "escalation specialist",
-      "count": 80,
+      "count": 37,
       "error": null
     },
     {
       "term": "deployment specialist",
-      "count": 29,
+      "count": 33,
       "error": null
     },
     {
       "term": "rollout specialist",
-      "count": 27,
+      "count": 37,
       "error": null
     }
   ]
