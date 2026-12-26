@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-25T21:32:48.404246Z",
-  "total_jobs_saved": 29,
+  "last_run": "2026-12-26T01:34:52.991104Z",
+  "total_jobs_saved": 22,
   "per_term_results": [
     {
       "term": "implementation",
-      "count": 80,
+      "count": 40,
       "error": null
     },
     {
@@ -14,72 +14,72 @@
     },
     {
       "term": "client onboarding specialist",
-      "count": 52,
+      "count": 48,
       "error": null
     },
     {
       "term": "customer onboarding specialist",
-      "count": 69,
+      "count": 63,
       "error": null
     },
     {
       "term": "senior onboarding specialist",
-      "count": 62,
-      "error": null
-    },
-    {
-      "term": "implementation specialist",
-      "count": 40,
-      "error": null
-    },
-    {
-      "term": "implementation consultant",
-      "count": 80,
-      "error": null
-    },
-    {
-      "term": "healthcare implementation consultant",
-      "count": 64,
-      "error": null
-    },
-    {
-      "term": "EMR implementation specialist",
       "count": 20,
       "error": null
     },
     {
-      "term": "EHR implementation specialist",
-      "count": 30,
-      "error": null
-    },
-    {
-      "term": "clinical systems analyst",
-      "count": 51,
-      "error": null
-    },
-    {
-      "term": "health information management analyst",
-      "count": 44,
-      "error": null
-    },
-    {
-      "term": "customer training specialist",
+      "term": "implementation specialist",
       "count": 76,
       "error": null
     },
     {
-      "term": "escalation specialist",
+      "term": "implementation consultant",
+      "count": 50,
+      "error": null
+    },
+    {
+      "term": "healthcare implementation consultant",
+      "count": 60,
+      "error": null
+    },
+    {
+      "term": "EMR implementation specialist",
       "count": 40,
       "error": null
     },
     {
+      "term": "EHR implementation specialist",
+      "count": 10,
+      "error": null
+    },
+    {
+      "term": "clinical systems analyst",
+      "count": 57,
+      "error": null
+    },
+    {
+      "term": "health information management analyst",
+      "count": 34,
+      "error": null
+    },
+    {
+      "term": "customer training specialist",
+      "count": 80,
+      "error": null
+    },
+    {
+      "term": "escalation specialist",
+      "count": 80,
+      "error": null
+    },
+    {
       "term": "deployment specialist",
-      "count": 79,
+      "count": 45,
       "error": null
     },
     {
       "term": "rollout specialist",
-      "count": 54,
+      "count": 9,
       "error": null
     }
   ]
