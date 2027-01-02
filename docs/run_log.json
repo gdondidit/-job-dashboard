@@ -1,6 +1,6 @@
 {
-  "last_run": "2027-01-01T18:28:50.907619Z",
-  "total_jobs_saved": 17,
+  "last_run": "2027-01-02T00:01:22.031373Z",
+  "total_jobs_saved": 10,
   "per_term_results": [
     {
       "term": "implementation",
@@ -14,7 +14,7 @@
     },
     {
       "term": "client onboarding specialist",
-      "count": 15,
+      "count": 17,
       "error": null
     },
     {
@@ -24,27 +24,27 @@
     },
     {
       "term": "senior onboarding specialist",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "term": "implementation specialist",
-      "count": 47,
-      "error": null
-    },
-    {
-      "term": "implementation consultant",
       "count": 27,
       "error": null
     },
     {
+      "term": "implementation consultant",
+      "count": 22,
+      "error": null
+    },
+    {
       "term": "healthcare implementation consultant",
-      "count": 14,
+      "count": 31,
       "error": null
     },
     {
       "term": "EMR implementation specialist",
-      "count": 21,
+      "count": 1,
       "error": null
     },
     {
@@ -54,32 +54,32 @@
     },
     {
       "term": "clinical systems analyst",
-      "count": 18,
+      "count": 13,
       "error": null
     },
     {
       "term": "health information management analyst",
-      "count": 17,
+      "count": 6,
       "error": null
     },
     {
       "term": "customer training specialist",
-      "count": 50,
+      "count": 40,
       "error": null
     },
     {
       "term": "escalation specialist",
-      "count": 50,
+      "count": 35,
       "error": null
     },
     {
       "term": "deployment specialist",
-      "count": 31,
+      "count": 17,
       "error": null
     },
     {
       "term": "rollout specialist",
-      "count": 5,
+      "count": 16,
       "error": null
     }
   ]
