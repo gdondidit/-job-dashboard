@@ -1,6 +1,6 @@
 {
-  "last_run": "2027-01-02T13:07:26.752809Z",
-  "total_jobs_saved": 10,
+  "last_run": "2027-01-02T19:05:09.420735Z",
+  "total_jobs_saved": 7,
   "per_term_results": [
     {
       "term": "implementation",
@@ -14,62 +14,62 @@
     },
     {
       "term": "client onboarding specialist",
-      "count": 11,
+      "count": 19,
       "error": null
     },
     {
       "term": "customer onboarding specialist",
-      "count": 14,
+      "count": 12,
       "error": null
     },
     {
       "term": "senior onboarding specialist",
-      "count": 27,
+      "count": 8,
       "error": null
     },
     {
       "term": "implementation specialist",
-      "count": 39,
+      "count": 13,
       "error": null
     },
     {
       "term": "implementation consultant",
-      "count": 20,
+      "count": 26,
       "error": null
     },
     {
       "term": "healthcare implementation consultant",
-      "count": 10,
-      "error": null
-    },
-    {
-      "term": "EMR implementation specialist",
-      "count": 11,
-      "error": null
-    },
-    {
-      "term": "EHR implementation specialist",
-      "count": 10,
-      "error": null
-    },
-    {
-      "term": "clinical systems analyst",
-      "count": 10,
-      "error": null
-    },
-    {
-      "term": "health information management analyst",
-      "count": 15,
-      "error": null
-    },
-    {
-      "term": "customer training specialist",
       "count": 40,
       "error": null
     },
     {
+      "term": "EMR implementation specialist",
+      "count": 0,
+      "error": null
+    },
+    {
+      "term": "EHR implementation specialist",
+      "count": 0,
+      "error": null
+    },
+    {
+      "term": "clinical systems analyst",
+      "count": 8,
+      "error": null
+    },
+    {
+      "term": "health information management analyst",
+      "count": 4,
+      "error": null
+    },
+    {
+      "term": "customer training specialist",
+      "count": 50,
+      "error": null
+    },
+    {
       "term": "escalation specialist",
-      "count": 20,
+      "count": 17,
       "error": null
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "term": "rollout specialist",
-      "count": 16,
+      "count": 6,
       "error": null
     }
   ]
